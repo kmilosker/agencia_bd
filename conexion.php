@@ -12,3 +12,4 @@ try {
     die("Error crítico en la conexión con la base de datos.");
 }
 ?>
+// Modificacion para pull request
